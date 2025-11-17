@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>標本抽出シミュレーター (信頼区間)</title>
+    <title>信頼区間シミュレーター</title>
     <style>
         /* (CSSは変更ありません) */
         body {
@@ -145,7 +145,7 @@
 <body>
 
     <div class="container">
-        <h1>標本抽出シミュレーター</h1>
+        <h1>信頼区間シミュレーター</h1>
         <p>母集団（正規分布）のパラメータを入力し、「サンプル抽出」ボタンを押してください。</p>
         <div class="controls">
             <div class="control-group">
@@ -341,8 +341,8 @@
 
             // 9. 信頼区間計算用に結果を保持
             currentMean = m; 
-            currentSampleMean = roundedMean;      
-            currentSampleStdDev = roundedStdDev;  
+            currentSampleMean = roundedMean;    
+            currentSampleStdDev = roundedStdDev; 
             currentN = n;
             
             // 10. 信頼区間エリアを表示
